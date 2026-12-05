@@ -1,0 +1,7 @@
+
+# Notebook checkpoints
+.ipynb_checkpoints
+
+
+# Python artefacts:
+__pycache__
