@@ -12,13 +12,13 @@ In order to run the code you will need to have SageMath installed.
 
 There are many ways to install sage on your machine, but the recommended way here is to install it through a [conda](https://www.anaconda.com/download?installer=miniconda) environment:
 
-```sh
+```bash
 conda create -n reverse_euler sage python=3.13
 ```
 
 Once you have it installed, you can access install the library as a standard python package:
 
-```sh
+```bash
 python -m pip install ./reverse_euler
 ```
 
