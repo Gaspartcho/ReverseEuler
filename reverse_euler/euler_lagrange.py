@@ -6,13 +6,13 @@ Provides
 
 
 def EulerLagrange(expr, t, q, qd, qdd):
-    """Returns the function
+    r"""Returns the function
 
     Args:
         expr : Expression
         t : Symbol for `t`
         q : Symbol for `q`
-        qd : Symbol for `\\dot{q}`
+        qd : Symbol for `\dot{q}`
     """
 
     elf = (

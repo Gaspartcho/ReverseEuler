@@ -77,11 +77,11 @@ class SarletMethod_1D:
 
         f = (-F.diff(self.qd) / self.mu).simplify_full()
 
-        L = integrate(integrate(f, self.qd), self.qd).simplify_full()
+        L = integrate(integrate(f, self.qd), self.qd)
 
         l_rem = self.Gamma(L.diff(self.qd)) - L.diff(self.q).simplify_full()
 
-        b = integrate(l_rem, self.q).simplify_full()
+        b = integrate(l_rem, self.q)
 
         L_prime = L + b
 
