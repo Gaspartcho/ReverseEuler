@@ -79,7 +79,7 @@ class SarletMethod_1D:
 
         L = integrate(integrate(f, self.qd), self.qd)
 
-        l_rem = self.Gamma(L.diff(self.qd)) - L.diff(self.q).simplify_full()
+        l_rem = (self.Gamma(L.diff(self.qd)) - L.diff(self.q)).simplify_full()
 
         b = integrate(l_rem, self.q)
 
