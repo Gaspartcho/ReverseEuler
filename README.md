@@ -19,7 +19,7 @@ conda create -n reverse_euler sage python=3.13
 Once you have it installed, you can access install the library as a standard python package:
 
 ```bash
-python -m pip install ./reverse_euler
+python -m pip install .
 ```
 
 Add `-e` to the above command if you want to install the library in "editable" mode (for development purposes).

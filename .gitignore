@@ -5,3 +5,4 @@
 
 # Python artefacts:
 __pycache__
+*.egg-info
